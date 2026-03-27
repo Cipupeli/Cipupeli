@@ -1,16 +1,34 @@
-## Hi there 👋
+## About me
 
-<!--
-**Cipupeli/Cipupeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍🎓 Second-year Computer Engineering student
 
-Here are some ideas to get you started:
+🌐 Open to collaborating on and contributing to existing projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Goals
+- Build efficient and practical solutions
+- Contribute to a real-world projects
+- Make the world a bit better using my knowledge
+
+🔗 Tech stack
+- Languages: C, C++, Python, Java, Verilog
+- Concepts: Data Structures, Multithreading, Algorithms
+- Tools & Systems: Linux, Windows, Docker, 
+
+📫 Contact info
+- Discord: cipupeli
+- Telegram: @Alexanndrik
+- Instagram: https://www.instagram.com/_alex_rosca_/
+
+🧑‍💻 Currently building
+- Desktop Image Viewer built with Python
+- University Game Project
+
+📚 Currently studying
+- Operating Systems
+- Software Architecture
+- Algorithms
+
+🦖 Fun facts
+- Cooking in my free time
+- Creating workout programs
+- Building personalized solutions
