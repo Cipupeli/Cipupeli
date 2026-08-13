@@ -2,7 +2,7 @@
 
 👨‍🎓 Second-year Computer Engineering student
 
-🌐 Open to collaborating on and contributing to existing projects
+🌐 Open to collaborating and contributing to existing projects
 
 🎯 Goals
 - Build efficient and practical solutions
